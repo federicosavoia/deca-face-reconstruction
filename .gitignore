@@ -1,0 +1,17 @@
+.venv/
+.bootstrap/
+DECA/
+originals/
+working/
+models/
+runs/
+__pycache__/
+*.pkl
+*.tar
+*.zip
+private/
+*.bak
+*.tmp
+*.pth
+*.pt
+*.ckpt

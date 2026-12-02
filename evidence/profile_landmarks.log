@@ -1,0 +1,20 @@
+Input: profile_new.webp
+SHA-256: 3d228bd502d6e26a8afa21824e257d3aa0c461033272cc71860abd4ee68a1010
+Crop: FAN 68 landmarks on a 768 x 1024 RGB copy, followed by the official DECA square crop (1.25) to 224 x 224
+Command: C:\Users\wesav\Desktop\DECA_SAVOIA\.venv\Scripts\python.exe -u run_demo.py --image runs\20261202-225913Z-3n_cigje\profile\landmarks\inputs\profile.png --out runs\20261202-225913Z-3n_cigje\profile\landmarks\outputs --crop landmarks
+Official demo: cpu, standard rasterizer with CPU backend, saveObj=True, saveImages=True, saveKpt=True, render_orig=False, useTex=False
+C:\Users\wesav\Desktop\DECA_SAVOIA\.venv\lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\wesav\Desktop\DECA_SAVOIA\.venv\lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+creating the FLAME Decoder
+trained model found. load C:\Users\wesav\Desktop\DECA_SAVOIA\DECA\data\deca_model.tar
+Verified pretrained tensors in E_flame
+Verified pretrained tensors in E_detail
+Verified pretrained tensors in D_detail
+  0%|          | 0/1 [00:00<?, ?it/s]C:\Users\wesav\Desktop\DECA_SAVOIA\DECA\decalib\utils\util.py:272: UserWarning: Using torch.cross without specifying the dim arg is deprecated.
+Please either pass the dim explicitly or simply use torch.linalg.cross.
+The default value of dim will change to agree with that of linalg.cross in a future release. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\aten\src\ATen\native\Cross.cpp:66.)
+  torch.cross(vertices_faces[:, 2] - vertices_faces[:, 1], vertices_faces[:, 0] - vertices_faces[:, 1]))
+100%|██████████| 1/1 [00:01<00:00,  1.15s/it]100%|██████████| 1/1 [00:01<00:00,  1.15s/it]
+-- please check the results in runs\20261202-225913Z-3n_cigje\profile\landmarks\outputs
