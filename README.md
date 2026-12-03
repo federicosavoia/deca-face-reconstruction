@@ -94,11 +94,3 @@ For the nose tip, the absolute forward discrepancy for the profile fit was 2.2% 
 The frontal photograph shows cheek width and the jaw outline, but the depth of the cheeks, the forward projection of the nose and the underside of the chin are weakly constrained. The profile gives a clearer depth contour on one side while hiding the opposite eye, cheek and jaw. Facial hair and shadows can alter the apparent jaw boundary. The dense face surface does not represent the hairstyle. Camera perspective, a slight change in head pitch and manual point placement can all affect these comparisons.
 
 A plausible rotation is evidence of a coherent rendered surface. Physical accuracy would require an independent calibrated reference, for example a structured-light scan registered to the model over the same visible face region. This assignment reports image proportions and normalized discrepancies only.
-
-## Contributions and sources
-
-I supplied the two photographs for this individual experiment. The reconstruction model, FLAME implementation and native demo are credited above. ChatGPT (Codex) helped prepare the environment, CPU rendering adapter, crop verification, approximate image annotations, labelled views and English report. The execution logs and measurements are generated from the actual run. [2D-FAN software](https://github.com/1adrianb/face-alignment)
-
-## Submission
-
-ORTUS receives the personal GitHub repository link, two original photographs and the labelled PNG views as individual files. If the profile failed, the folder contains the actual error capture. The private results folder also contains raw OBJ exports, crop previews and the same-side comparison. Provide lecturer access if the repository is private.
